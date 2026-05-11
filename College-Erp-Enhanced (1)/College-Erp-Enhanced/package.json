@@ -1,0 +1,15 @@
+{
+  "name": "college-erp-enhanced",
+  "version": "2.0.0",
+  "description": "Enhanced MERN College ERP System",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "seed:drop": "cd server && npm run seed:drop",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["MERN", "ERP", "College", "React", "Node"],
+  "license": "MIT"
+}

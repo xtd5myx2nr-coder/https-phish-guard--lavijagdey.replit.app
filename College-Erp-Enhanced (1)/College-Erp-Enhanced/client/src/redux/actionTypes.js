@@ -1,0 +1,9 @@
+export const SET_ERRORS = "SET_ERRORS";
+export const UPDATE_ADMIN    = "UPDATE_ADMIN";
+export const UPDATE_FACULTY  = "UPDATE_FACULTY";
+export const UPDATE_STUDENT  = "UPDATE_STUDENT";
+export const ADMIN_LOGIN     = "ADMIN_LOGIN";
+export const FACULTY_LOGIN   = "FACULTY_LOGIN";
+export const STUDENT_LOGIN   = "STUDENT_LOGIN";
+export const LOGOUT          = "LOGOUT";
+export const SET_LOADING     = "SET_LOADING";
